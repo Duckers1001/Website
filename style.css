@@ -1,0 +1,27 @@
+ 
+#boba-image {
+    width: 200px;
+    text-align: center;
+}
+#matcha-image {
+    width: 200px;
+    text-align: center;
+}
+#taro-image {
+    width: 200px;
+    text-align: center;
+}
+#bobaa {
+    width: 200px;
+    text-align: center;
+}
+#cat-dance {
+    width: 300px;
+    text-align: center;
+}
+body {
+    text-align: center;
+    font-family: 'times new roman', times, serif;
+    background: black;
+    color: wheat;
+}
